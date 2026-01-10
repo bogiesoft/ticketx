@@ -303,7 +303,7 @@ a {
 				<table class="main" width="100%" cellpadding="0" cellspacing="0">
 					<tr>
 						<td class="alert alert-xticket">
-                        Hello {{ ucfirst($ticketOwner->fullname) }}
+                        Hola {{ ucfirst($ticketOwner->fullname) }}
 						</td>
 					</tr>
 					<tr>
@@ -311,17 +311,23 @@ a {
 							<table width="100%" cellpadding="0" cellspacing="0">
 								<tr>
 									<td class="content-block">
-                                Your support ticket with ID #{{ $ticket->ticket_id }} has changed status to <strong>{{ $ticket->status->name }}</strong>
+                                Su ticket de soporte con ID #{{ $ticket->ticket_id }} ha cambiado de estado a <strong>{{ $ticket->status->name }}</strong>
 									</td>
 								</tr>
 								<tr>
 									<td class="content-block">
-										<a href="{{ url('tickets/'. $ticket->ticket_id) }}" class="btn-primary">View my ticket</a>
+										<a href="{{ url('tickets/'. $ticket->ticket_id) }}" class="btn-primary">Ver mi ticket</a>
+									</td>
+								</tr>
+								<tr>
+									<td class="content-block" style="color: #999; font-size: 12px; font-style: italic;">
+										<strong>Nota:</strong> No responder directamente a este correo. Por favor, acceda al sistema para ver y responder al ticket.
 									</td>
 								</tr>
 								<tr>
 									<td class="content-block">
-										- {{ site_name() }} Team
+										Atentamente,<br/>
+										<strong>Equipo de Soporte MV Aceros</strong>
 									</td>
 								</tr>
 							</table>
